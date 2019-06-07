@@ -6,4 +6,4 @@
 - Google Chrome
 
 ### 診断結果
-[こちら](Results)
+[こちら](results)
